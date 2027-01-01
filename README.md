@@ -19,15 +19,14 @@ Senior software engineer with **8+ years** in finance, payments & clinical syste
 
 ### Personal automation systems
 
-A family of always-on notifiers and agents I run for myself: job alerts across LinkedIn and ATS boards with pay/stack filtering, watch/sneaker/perfume deal monitoring, and gift-card tracking. Each one polls, deduplicates, decides, and notifies — with human approval before anything irreversible.
+I run a small fleet of always-on automation systems for myself — deal notifiers, a Reddit relay, browser extensions and a private wardrobe app — built to the standard I'd want at work: monitored, tested and safe to leave unattended.
 
-| Decision | Why |
-| --- | --- |
-| Deterministic filters first, model judgement second | Cheap rules reject most noise; the model only sees plausible candidates |
-| Seen-state persisted across runs | Restarts never re-alert the same item |
-| Approval before action | Alerts inform; purchases and applications stay human decisions |
+- **Reddit relay (Devvit):** reads up to 13 deal subreddits every minute from Reddit's Developer Platform, strips usernames, and forwards to private Discord channels for my notifiers. Dedupe by id, budgeted comment-tree walks, deletion propagation (a removed post purges everything derived from it), heartbeats and catch-up after downtime.
+- **Deal notifiers (Node, zero runtime dependencies):** watch, sneaker, perfume, protein, gift-card and stock notifiers polling subreddits, seller stores and catalogues every few minutes. Deterministic rules decide what rings my phone vs files quietly; Gemini vision is a gated extractor for price-in-photo listings, with structured-output schemas, strict validation, PII scrubbing and per-day quota budgets. Healthchecks heartbeats, replayable recorded fixtures, and dry-run tooling throughout.
+- **Browser extensions (MV3):** restock auto-buy assistants that rebuild and verify the cart and open the payment page — then stop and alert me to pay. Human approval stays in the loop where money moves.
+- **Wardrobe assistant:** a private full-stack app (Node + SQLite, reached over Tailscale) that imports items from any shop link behind a review screen and answers "should I buy this?" with an AI provider router (Gemini/OpenAI/Anthropic), schema-validated verdicts and outfit pairing against what I already own.
 
-`Python` `FastAPI` `TypeScript` `React` `PostgreSQL` `Redis`
+Design rules across all of them: deterministic gates before model calls, structured outputs with validation, cost/quota budgets, deletion and privacy handling by default, and tests I can replay when a source changes shape.
 
 ## How I design agent systems
 
