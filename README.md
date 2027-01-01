@@ -1,29 +1,25 @@
-<h1 align="center">Hi 👋, I'm Faizan</h1>
-<h3 align="center">A passionate Web Developer</h3>
+# Faizan Ahmed Khan
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=faizan-aka&label=Profile%20views&color=42b40e&style=flat" alt="faizan-aka" /> </p>
+**Senior Software Engineer | Applied AI & Financial Systems**
 
-- 🔭 I’m currently working on **Front End & Back End Web Development**
+Senior software engineer with 8+ years across financial data, payments and clinical systems. I build AI-assisted development tools and human-in-the-loop workflows, backed by deep React/TypeScript and Node.js-on-AWS experience.
 
-- 🌱 I’m currently learning **Back End Web Development**
+### What I've built
 
-- 👯 I’m looking to collaborate on **Full Stack Development Project**
+- 32 reusable AI coding-agent skills and 12 path-scoped instruction files used across four repositories
+- An internal Figma-to-code generator using LangGraph, MCP and Claude on Amazon Bedrock, cutting UI development time by 60%
+- A human-in-the-loop financial document-review workflow for checking extracted fund data against its source
+- Real-time market-data delivery reduced from about two seconds to under 200 ms
+- Node.js payment and onboarding services using AWS Lambda, DynamoDB, Razorpay and KYC integrations
 
-- 🤝 I’m looking for help with **Back End Web Development**
+### Core stack
 
-- 💬 Ask me about **Anything**
+TypeScript, React, Next.js, Node.js, AWS, MCP, LangGraph, Amazon Bedrock, PostgreSQL, Redis and DynamoDB
 
-- 📫 How to reach me **faizan.lko888@gmail.com**
+### Current focus
 
-- 📄 Know about my experiences [https://cutt.ly/0WtbuhU](https://cutt.ly/0WtbuhU)
+Building production-grade Applied AI systems around permission-aware retrieval, agent workflows, evaluation, human approval and reliable AI product interfaces.
 
-- ⚡ Fun fact: **Sleeping is one of my favorite hobbies :)**
+My longer-term interests include financial-document intelligence, LLM gateways, model routing, observability and cost-aware AI infrastructure.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/faizanaka" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="faizanaka" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/faizan-aka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="faizan-aka" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+[LinkedIn](https://www.linkedin.com/in/faizan-aka/) · mail.faizan.work@gmail.com
