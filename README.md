@@ -28,6 +28,8 @@ I run a small fleet of always-on automation systems for myself — deal notifier
 
 Design rules across all of them: deterministic gates before model calls, structured outputs with validation, cost/quota budgets, deletion and privacy handling by default, and tests I can replay when a source changes shape.
 
+I wrote about the architecture: [I built a fleet of deal notifiers that run unattended — here's the architecture](https://dev.to/faizanaka/i-built-a-fleet-of-deal-notifiers-that-run-unattended-heres-the-architecture-4e9k) (dev.to).
+
 ## How I design agent systems
 
 - **Models propose, code decides.** An LLM can explain a decision; deterministic checks and human approval authorise it.
